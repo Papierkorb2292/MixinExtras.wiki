@@ -35,7 +35,7 @@ private boolean onlyRenderIfAllowed(TargetClass instance, float tickDelta) {
 `render` would then only be called if your handler method returns `true`.
 Multiple mods can do this at the same time, and all their conditions will be applied.
 
-### Code Diff
+#### Code Diff
 ```diff
 + if (onlyRenderIfAllowed(this, this.tickDelta)) {
     this.render(this.tickDelta);
