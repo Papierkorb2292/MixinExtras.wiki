@@ -6,7 +6,8 @@ _every_ ATHROW opcode will be returned and thus every exception throw will be im
 specify a particular ATHROW use the `ordinal` parameter. The injection
 point accepts the following parameters from `@At`:
 
-#### ordinal
+__ordinal__:
+
   The ordinal position of the ATHROW opcode to match, if not specified
   then the injection point returns _all_ ATHROW opcodes. For example
   if the ATHROW opcode appears 3 times in the method and you want to match
