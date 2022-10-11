@@ -15,7 +15,7 @@ __ordinal__:
   zero-indexed). The default value is `-1` which supresses ordinal
   matching
 
-### Example:
+### Example
 
 ```java
 @Inject(
