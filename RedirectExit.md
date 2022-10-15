@@ -33,5 +33,5 @@ private void allowNullParameter(Throwable throwable) { }
 
 ```diff
 - throw new IllegalArgumentException("Paramater can't be null")
-+ allowNullParameter(IllegalArgumentException("Paramater can't be null"))
++ allowNullParameter(new IllegalArgumentException("Paramater can't be null"))
 ```
