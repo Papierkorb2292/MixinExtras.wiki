@@ -16,7 +16,7 @@ In all of these cases, you can optionally add the enclosing method's parameters 
 
 When targeting code such as the following:
 ```java
-throw new IllegalArgumentException("Paramater can't be null")
+throw new IllegalArgumentException("Paramater can't be null");
 ```
 you may wish to remove the `throw` statement.
 
